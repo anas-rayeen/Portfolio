@@ -12,8 +12,8 @@ import { useEffect } from "react";
 
 const Navbar = () => {
     const [showMenu, setShowMenu] = useState(false);
-    const location = useLocation();        // 👈 current route track karega
-    const menuRef = useRef(null);           // 👈 mobile menu ka ref
+    const location = useLocation();        //  current route track karega
+    const menuRef = useRef(null);           //  mobile menu ka ref
     const buttonRef = useRef(null);
 
 
@@ -77,7 +77,7 @@ useEffect(() => {
         };
 
         document.addEventListener("mousedown", handleClickOutside);
-        document.addEventListener("touchstart", handleClickOutside); // mobile ke liye
+        document.addEventListener("touchstart", handleClickOutside); // for mobile
 
         return () => {
             document.removeEventListener("mousedown", handleClickOutside);

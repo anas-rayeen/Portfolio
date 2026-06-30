@@ -85,13 +85,13 @@ const ProjectsNav = () => {
                 { 
                     y: 80, 
                     opacity: 0,
-                    filter: "blur(8px)"   // 👈 blur add kiya
+                    filter: "blur(8px)"   
                 },
                 {
                     y: 0,
                     opacity: 1,
                     filter: "blur(0px)",
-                    duration: 0.9,          // 👈 lamba duration
+                    duration: 0.9,         
                     // delay: index * 0.25,
                     ease: "power2.out",
                 }
