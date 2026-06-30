@@ -4,7 +4,7 @@ import Crispers from "../../assets/crispers.jpeg";
 import Ecommerce from "../../assets/Ecommerce1.jpeg";
 import GitHub from "../../assets/github.png"
 import Amazon from "../../assets/amazon.jpeg";
-import Foodie from "../../assets/Foodie.jpeg";
+import Foodie from "../../assets/foodie.jpeg";
 import Pokemon from "../../assets/pokemon.jpeg";
 import Portfolio from "../../assets/portfolio.jpeg";
 
